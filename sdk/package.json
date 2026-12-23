@@ -34,8 +34,8 @@
     "check:package": "bun run build && cd tools && bun install --frozen-lockfile --silent && ./node_modules/.bin/publint .. && ./node_modules/.bin/attw --pack .. --profile esm-only"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
-    "vitest": "5.0.2"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
   "types": "./dist/index.d.ts",
   "keywords": [
